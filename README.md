@@ -33,16 +33,16 @@ Only the builder understands the pulse.
 Below is the most recent pulse. The visualization displays the encoded activity as symbolic glyphs representing commits, changes, and development rhythm.
 
 ```
-▣☁☁■☝☁▣☁☁■☝☁▣☁☁
-■☝☁▣☁☁■☝☁▣☁☁■☝☁
-▣☁☁■☝☁
+☊☋◨▩☘☤☘☊☋◨▩☘☤☘☊
+☋◨▩☘☤☘☊☋◨▩☘☤☘☊☋
+◨▩☘☤☘
 ```
 
 #### Last Pulse:
-- **Timestamp**: [2026-12-05 06:21:49 UTC]
-- **Resonance**: [medium]
-- **Cycle**: [48]
-- **Pattern**: [epsilon]
+- **Timestamp**: [2026-12-06 06:06:41 UTC]
+- **Resonance**: [resonant]
+- **Cycle**: [49]
+- **Pattern**: [gamma]
 
 ## 🔮 Reading the Glyphs
 
