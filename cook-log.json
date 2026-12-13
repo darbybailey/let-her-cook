@@ -9454,5 +9454,21 @@
       "secondary": "#FFBE0B",
       "layout": "linear"
     }
+  },
+  {
+    "timestamp": "2026-12-13T11:57:10.495756",
+    "glyphs": "\u25d4\u25da\u260a\u260e\u25d2",
+    "pulse": true,
+    "meta": {
+      "cycle": 50,
+      "intensity": 0.66,
+      "resonance": "resonant",
+      "pattern": "beta"
+    },
+    "visual": {
+      "primary": "#FF006E",
+      "secondary": "#FFBE0B",
+      "layout": "constellation"
+    }
   }
 ]
